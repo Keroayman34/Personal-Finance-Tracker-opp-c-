@@ -1,0 +1,35 @@
+[INCOMES]
+3000|2026-01-01|Salary
+800|2026-01-05|Freelance
+250|2026-01-07|Bonus
+400|2026-01-10|Project
+150|2026-01-12|Gift
+600|2026-01-15|Part-time
+200|2026-01-18|Tutoring
+350|2026-01-20|Online Work
+700|2026-01-25|Bonus
+200|2026-01-28|Refund
+550|2026-01-01|freelancing job
+[EXPENSES]
+1000|2026-01-02|Rent
+300|2026-01-03|Food
+150|2026-01-05|Transportation
+200|2026-01-07|Entertainment
+120|2026-01-09|Internet
+180|2026-01-11|Food
+90|2026-01-13|Mobile
+250|2026-01-16|Shopping
+140|2026-01-20|Transportation
+160|2026-01-24|Entertainment
+[BUDGETS]
+Rent|1200|1000
+Food|600|480
+Transportation|400|290
+Entertainment|300|360
+Internet|200|120
+Mobile|150|90
+Shopping|500|250
+Health|250|0
+Education|400|0
+Utilities|350|0
+Gym|450|0

@@ -1,0 +1,64 @@
+========================================
+Personal Finance Tracker - Compilation Guide
+========================================
+
+REQUIREMENTS:
+- A C++ compiler that supports C++17 standard
+- One of: MinGW-w64, MSVC, or Clang
+
+COMPILATION METHODS:
+-------------------
+
+Method 1: Using the batch script (Windows)
+    Double-click compile.bat or run:
+    compile.bat
+
+Method 2: Using Makefile (if make is installed)
+    make
+    ./finance_tracker  (Linux/Mac)
+    finance_tracker.exe  (Windows)
+
+Method 3: Using CMake
+    mkdir build
+    cd build
+    cmake ..
+    make  (or cmake --build . on Windows)
+    ./PersonalFinanceTracker
+
+Method 4: Direct compilation with g++
+    g++ -std=c++17 -Wall -Wextra -O2 -o finance_tracker.exe *.cpp
+
+Method 5: Direct compilation with clang++
+    clang++ -std=c++17 -Wall -Wextra -O2 -o finance_tracker.exe *.cpp
+
+Method 6: Using MSVC (Visual Studio Developer Command Prompt)
+    cl /EHsc /std:c++17 /O2 /Fe:finance_tracker.exe *.cpp
+
+RUNNING:
+--------
+After compilation, run:
+    finance_tracker.exe  (Windows)
+    ./finance_tracker  (Linux/Mac)
+
+INSTALLING A COMPILER:
+----------------------
+
+Windows:
+1. MinGW-w64 (Recommended):
+   - Download from: https://www.mingw-w64.org/downloads/
+   - Or install MSYS2: https://www.msys2.org/
+   - Add to PATH environment variable
+
+2. Visual Studio Build Tools:
+   - Download from: https://visualstudio.microsoft.com/downloads/
+   - Select "Desktop development with C++" workload
+
+3. Visual Studio Community (Full IDE):
+   - Download from: https://visualstudio.microsoft.com/
+   - Includes compiler and IDE
+
+TROUBLESHOOTING:
+---------------
+- If "g++ not found": Install MinGW-w64 or add it to PATH
+- If compilation errors: Make sure all .h and .cpp files are in the same directory
+- If linking errors: Check that all source files are included in compilation
